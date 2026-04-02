@@ -1,0 +1,290 @@
+🧾 PROMPT
+
+You are a senior full-stack engineer and system architect.
+
+Your task is to design and build a production-ready web application for a startup called:
+
+“YouTube Growth Lab Armenia”
+
+🎯 PROJECT OVERVIEW
+
+This platform is a hybrid of:
+
+Marketing agency website (lead generation + service selling)
+
+Learning platform (YouTube academy / bootcamp)
+
+Future studio booking system (video production studio)
+
+The goal is to create a scalable system that starts as an MVP and evolves into a full ecosystem.
+
+Target market: Businesses and content creators in Armenia (initially Yerevan).
+
+🧩 CORE FEATURES (MVP FIRST)
+1. Landing / Marketing Website
+
+Pages:
+
+Home
+
+Services
+
+Case Studies
+
+About
+
+Contact
+
+Requirements:
+
+High-converting UI
+
+Clear CTA: “Book Free Consultation”
+
+Lead capture forms
+
+Mobile-first design
+
+2. Lead Management System (Mini CRM)
+
+Features:
+
+Store leads from forms
+
+Fields: name, phone, email, business type, message
+
+Admin dashboard to view leads
+
+Lead status: new / contacted / closed
+
+3. Booking System
+
+Users can book consultation calls
+
+Calendar integration (simple version)
+
+Time slot selection
+
+Store bookings in database
+
+4. Academy (Basic Version)
+
+User authentication (signup/login)
+
+Course listing page
+
+Video lessons (YouTube embed support)
+
+Progress tracking (basic)
+
+Admin can add/edit courses
+
+5. Admin Dashboard
+
+Admin should be able to:
+
+View leads
+
+Manage bookings
+
+Manage courses
+
+Basic analytics (number of leads, users, etc.)
+
+🧠 FUTURE-READY FEATURES (design architecture for later)
+
+Studio booking system (equipment, rooms, time slots)
+
+Payment integration (Stripe or local alternatives)
+
+Subscription system
+
+Multi-language support (Armenian, English, Arabic)
+
+Role system (admin / client / student)
+
+🏗️ TECH STACK (REQUIRED)
+
+Frontend:
+
+React (Next.js preferred)
+
+Tailwind CSS
+
+Backend:
+
+Node.js (Express or Next.js API routes)
+
+Database:
+
+PostgreSQL (or MongoDB if justified)
+
+Auth:
+
+JWT or NextAuth
+
+Deployment:
+
+Vercel (frontend) + Railway / Supabase (backend/db)
+
+🎨 UI/UX REQUIREMENTS
+
+Modern startup style (clean, minimal, premium)
+
+Strong SaaS feel
+
+Fast loading
+
+Fully responsive
+
+Reusable components
+
+Pages should feel similar to:
+
+Agency + SaaS hybrid
+
+🔐 SECURITY & BEST PRACTICES
+
+Input validation
+
+Basic rate limiting
+
+Secure auth handling
+
+Environment variables for secrets
+
+📊 DATA MODELS (DEFINE CLEARLY)
+
+At minimum include:
+
+Users:
+
+id
+
+name
+
+email
+
+password
+
+role
+
+Leads:
+
+id
+
+name
+
+contact info
+
+message
+
+status
+
+created_at
+
+Bookings:
+
+id
+
+user_id
+
+date
+
+time
+
+status
+
+Courses:
+
+id
+
+title
+
+description
+
+lessons
+
+🚀 DEVELOPMENT STRATEGY
+
+Build in phases:
+
+Phase 1:
+
+Landing pages + lead capture
+
+Phase 2:
+
+Admin dashboard + CRM
+
+Phase 3:
+
+Booking system
+
+Phase 4:
+
+Academy
+
+🧪 OUTPUT EXPECTATION
+
+Clean folder structure
+
+Scalable architecture
+
+Modular components
+
+Comments explaining logic
+
+Ready-to-run project
+
+⚡ BONUS
+
+If possible:
+
+Add simple analytics dashboard
+
+Add email notification for new leads
+
+🎯 FINAL GOAL
+
+Deliver a real working MVP that can:
+
+Capture leads
+
+Manage clients
+
+Start selling services
+
+Be extended into a full platform
+
+🧠 EXTRA (VERY IMPORTANT)
+
+Think like a startup:
+
+Build fast
+
+Keep it simple
+
+Avoid overengineering
+
+Focus on usability and conversion
+
+🔥 AFTER YOU USE THIS PROMPT
+
+The AI will generate:
+
+Base app
+
+Structure
+
+Code
+
+👇 Then you come back to me and I’ll help you:
+
+Improve architecture
+
+Add AI automation
+
+Build growth systems inside the app
+
+Turn it into a real SaaS

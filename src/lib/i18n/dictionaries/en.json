@@ -1,0 +1,55 @@
+{
+  "common": {
+    "get_started": "Get Started",
+    "contact_us": "Contact Us",
+    "login": "Login",
+    "logout": "Logout",
+    "academy": "Academy",
+    "booking": "Book Studio",
+    "services": "Services",
+    "success_stories": "Success Stories"
+  },
+  "hero": {
+    "badge": "V2.0: Strategic Ads & ROI Focus",
+    "title_start": "Exponentially Grow Your",
+    "title_highlight": "Business with YouTube Ads",
+    "description": "We don't just 'make videos'. We build high-conversion sales engines using YouTube's powerful ad targeting and world-class commercial production.",
+    "cta_audit": "Get Free Ads ROI Audit",
+    "cta_learn": "View Ad Services"
+  },
+  "services": {
+    "title": "Scale Your Business",
+    "subtitle": "High-Impact Ad Solutions & Production",
+    "items": {
+      "ads": {
+        "title": "Ad Spend Optimization",
+        "desc": "Stop wasting money. We optimize your YouTube Ads for maximum ROI and lower customer acquisition costs."
+      },
+      "production": {
+        "title": "Commercial Production",
+        "desc": "Broadcast-quality video ads designed specifically for high-conversion performance on YouTube."
+      },
+      "funnel": {
+        "title": "Full-Funnel Strategy",
+        "desc": "From awareness to conversion, we manage your entire YouTube advertising ecosystem."
+      },
+      "leads": {
+        "title": "B2B Lead Generation",
+        "desc": "Scale your lead flow with targeted video content built for specifically chosen business segments."
+      },
+      "influencer": {
+        "title": "Partner Growth",
+        "desc": "Connect your brand with Armenia's top influencers for strategic, high-reach collaborations."
+      },
+      "analytics": {
+        "title": "Growth Analytics",
+        "desc": "Deep attribution tracking to see exactly how your YouTube efforts impact your bottom line."
+      }
+    }
+  },
+  "academy": {
+    "badge": "The Growth Academy",
+    "title": "Master the YouTube Algorithm",
+    "description": "From zero to monetization. Access exclusive courses developed by top creators and growth specialists in Armenia."
+  }
+}

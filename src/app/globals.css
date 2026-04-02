@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* ─── Enable class-based dark mode for Tailwind v4 ──────────────
+   Without this, dark: variants respond to prefers-color-scheme
+   (system) only. This makes them respond to .dark on <html>.    */
+@variant dark (&:where(.dark, .dark *));
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #0d0d0d;
+  --card: #f8fafc;
+  --card-foreground: #0d0d0d;
+  --popover: #ffffff;
+  --popover-foreground: #0d0d0d;
+  --primary: #ff4d4f;
+  --primary-foreground: #ffffff;
+  --secondary: #991b1b;
+  --secondary-foreground: #ffffff;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #ff4d4f10;
+  --accent-foreground: #ff4d4f;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #ff4d4f;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --card: #120f0f;
+  --card-foreground: #ffffff;
+  --popover: #0a0a0a;
+  --popover-foreground: #ffffff;
+  --primary: #ff4d4f;
+  --primary-foreground: #ffffff;
+  --secondary: #991b1b;
+  --secondary-foreground: #ffffff;
+  --muted: #1a1112;
+  --muted-foreground: #a1a1aa;
+  --accent: #ff4d4f20;
+  --accent-foreground: #ffffff;
+  --border: #1a1112;
+  --input: #1a1112;
+  --ring: #ff4d4f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+
+  --font-sans:    var(--font-inter);
+  --font-display: var(--font-merienda);
+  --font-mono:    ui-monospace, monospace;
+
+  /* back-compat aliases */
+  --font-barlow:     var(--font-merienda);
+  --font-montserrat: var(--font-merienda);
+  --font-poppins:    var(--font-merienda);
+  --font-jakarta:    var(--font-merienda);
+  --font-bricolage:  var(--font-merienda);
+  --font-syne:       var(--font-merienda);
+  --font-outfit:     var(--font-merienda);
+  --font-dm-sans:    var(--font-inter);
+}
+
+/* ─── Base ─────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-display {
+  font-family: var(--font-merienda), cursive;
+}
+
+.glass-panel {
+  background: color-mix(in srgb, var(--card) 70%, transparent);
+  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--primary) 10%, transparent);
+}
+
+/* ─── Keyframes ──────────────────────────────── */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-14px); }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.animate-float-slow { animation: float-slow 8s ease-in-out infinite; }
+.animate-dot-pulse  { animation: dot-pulse  2s ease-in-out infinite; }
